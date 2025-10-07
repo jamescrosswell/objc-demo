@@ -1,0 +1,2 @@
+xcodebuild archive -scheme HelloSwift -destination "generic/platform=iOS Simulator" -archivePath ./output/HelloSwift-Sim SKIP_INSTALL=NO BUILD_LIBRARY_FOR_DISTRIBUTION=YES
+xcodebuild -create-xcframework -framework ./output/HelloSwift-Sim.xcarchive/Products/Library/Frameworks/HelloSwift.framework -output ./output/HelloSwift.xcframework
