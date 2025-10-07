@@ -1,1 +1,4 @@
 /HelloSwift/output
+.idea
+**/obj/*
+**/bin/*
